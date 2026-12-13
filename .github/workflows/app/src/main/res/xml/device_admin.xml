@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://android.com">
+    <uses-policies>
+        <force-lock />
+        <wipe-data />
+        <limit-password />
+        <watch-login />
+        <reset-password />
+        <encrypted-storage />
+        <disable-camera />
+        <disable-keyguard-features />
+    </uses-policies>
+</device-admin>
